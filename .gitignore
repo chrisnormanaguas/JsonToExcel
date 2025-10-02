@@ -1,0 +1,45 @@
+# Ignore build output
+bin/
+obj/
+
+# Ignore user-specific project files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Ignore Visual Studio settings folder
+.vs/
+
+# Ignore packages folder (use NuGet restore instead)
+packages/
+*.nupkg
+*.snupkg
+
+# Ignore temporary keys (like for signing)
+*.pfx
+
+# Ignore build logs
+*.log
+
+# Ignore publish output
+publish/
+*.exe
+*.dll
+
+# Ignore cache and temp
+*.cache
+*.tmp
+*.temp
+
+# Ignore OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Keep important project files
+!JsonToExcel.csproj
+!packages.config
+!favicon.ico
